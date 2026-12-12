@@ -149,5 +149,15 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-12": {
+    "warning_count": 1,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "14:58:06 WARNING openstates: Skipping bill B26-0260 which is listed as broken (returning 500 when we request its details)"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
